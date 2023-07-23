@@ -23,8 +23,8 @@ The above will not work if you have `secure` enabled, because according to the d
 
 Now with that (brief) history in mind. The reason why I created this plugin was to:
 
-1. Try out denops.vim to help write a vim plugin with Deno
-2. Due to the limitation of `secure`, I wanted to find a way to circumvent around that yet securely execute project
-   config file
+1. Due to the limitation of `secure`, I wanted to find a way to circumvent around that yet securely execute project
+   config file.
+2. Try out denops.vim to help write a vim plugin with Deno.
 
 With that, I set out to write this plugin.
